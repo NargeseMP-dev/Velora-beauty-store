@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product | VELORA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="site-header"></div>
+
+    <div class="pd-breadcrumb">
+        <a href="home.html">Home</a> / <a href="shop.html">Shop</a> / <span class="pd-crumb">Product</span>
+    </div>
+
+    <section class="product-detail">
+
+        <div class="pd-gallery">
+            <div class="pd-main-img">
+                <img src="" alt="">
+                <span class="pd-tag is-hidden"></span>
+            </div>
+            <div class="pd-thumbs"></div>
+        </div>
+
+        <div class="pd-info">
+            <span class="pd-cat"></span>
+            <h1 class="pd-name"></h1>
+
+            <div class="pd-rating">
+                <span class="pd-stars"></span>
+                <span class="pd-reviews"></span>
+            </div>
+
+            <p class="pd-price"></p>
+            <p class="pd-short"></p>
+
+            <div class="pd-colors is-hidden">
+                <span class="pd-color-label">Shade: <span class="pd-color-name"></span></span>
+                <div class="pd-swatches"></div>
+            </div>
+
+            <div class="pd-buy">
+                <div class="pd-qty">
+                    <button class="pd-qty-minus" aria-label="Decrease quantity">&minus;</button>
+                    <span class="pd-qty-num">1</span>
+                    <button class="pd-qty-plus" aria-label="Increase quantity">+</button>
+                </div>
+                <button class="pd-add">Add to Cart</button>
+            </div>
+
+            <ul class="pd-perks">
+                <li>Free shipping on orders over $50</li>
+                <li>14-day easy returns</li>
+                <li>100% secure payment</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section class="pd-tabs">
+        <div class="pd-tab-buttons">
+            <button class="pd-tab-btn active" data-tab="description">Description</button>
+            <button class="pd-tab-btn" data-tab="details">Details</button>
+            <button class="pd-tab-btn" data-tab="how">How to use</button>
+            <button class="pd-tab-btn" data-tab="ingredients">Ingredients</button>
+        </div>
+
+        <div class="pd-tab-panel active" data-panel="description"></div>
+        <div class="pd-tab-panel" data-panel="details"><ul class="pd-details-list"></ul></div>
+        <div class="pd-tab-panel" data-panel="how"></div>
+        <div class="pd-tab-panel" data-panel="ingredients"></div>
+    </section>
+
+    <section class="pd-related">
+        <h3>You May Also Like</h3>
+        <div class="pd-related-grid"></div>
+    </section>
+
+    <div id="site-footer"></div>
+
+    <script src="index.js"></script>
+</body>
+</html>
